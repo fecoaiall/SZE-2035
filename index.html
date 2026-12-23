@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Egyetem 2035 · University 2035</title>
+<meta name="description" content="Egy nap a 2035-ös Széchenyi István Egyetemen – AI-jal készült rövidfilm. A day at Széchenyi István University in 2035 – a short film made with AI.">
+<meta property="og:title" content="Egyetem 2035 · University 2035">
+<meta property="og:image" content="https://fecoaiall.github.io/SZE-2035/media/hu.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23242943'/%3E%3Cpath d='M12 9l12 7-12 7z' fill='%2350ADC9'/%3E%3C/svg%3E">
+<style>
+:root{--bg:#161A2C;--sf:#1E2338;--tx:#EEF2F7;--mt:#AEB6C8;--ln:#323952;--ac:#50ADC9;--am:#F2A230}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.5 "Segoe UI",Roboto,Arial,sans-serif}
+body{min-height:100vh;display:flex;flex-direction:column}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:14px 22px;border-bottom:1px solid var(--ln)}
+.brand{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.brand h1{margin:0;font:italic 800 26px/1.1 "Arial Narrow",Arial,sans-serif;letter-spacing:.02em;text-transform:uppercase}
+.brand h1 b{color:var(--ac)}
+.brand span{color:var(--mt);font-size:14px}
+.tools{display:flex;gap:8px;flex-wrap:wrap}
+.lang{display:inline-flex;align-items:center;gap:8px;padding:7px 12px;border:1px solid var(--ln);border-radius:999px;background:var(--sf);color:var(--tx);font:600 14px inherit;cursor:pointer}
+.lang svg{width:26px;height:17px;border-radius:2px;box-shadow:0 0 0 1px #0006}
+.lang[aria-pressed=true]{border-color:var(--ac);box-shadow:0 0 0 2px var(--ac) inset}
+.mob{padding:7px 12px;border:1px solid var(--ln);border-radius:999px;background:transparent;color:var(--mt);font:600 13px inherit;cursor:pointer}
+.mob[aria-pressed=true]{color:var(--tx);border-color:var(--am)}
+main{flex:1;width:100%;max-width:1200px;margin:0 auto;padding:22px}
+.player{position:relative;background:#000;border-radius:12px;overflow:hidden;box-shadow:0 10px 40px #0008}
+.player:fullscreen{display:flex;align-items:center;border-radius:0}.player:fullscreen video{height:100%;aspect-ratio:auto;object-fit:contain}
+video{display:block;width:100%;aspect-ratio:16/9;background:#000}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:12px}
+.bar .t{color:var(--mt);font-size:14px}
+.fs{display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border:0;border-radius:8px;background:var(--ac);color:#0d1424;font:700 15px inherit;cursor:pointer}
+.fs svg{width:18px;height:18px}
+.warn{display:flex;gap:14px;align-items:center;margin-top:16px;padding:14px 18px;border:1px solid var(--am);border-radius:10px;background:#F2A23014}
+.warn .ic{flex:none;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:var(--am);color:#161A2C}
+.warn .ic svg{width:24px;height:24px}
+.warn b{display:block;font-size:17px}
+.warn p{margin:2px 0 0;color:var(--mt);font-size:14px}
+.note{margin-top:18px;color:var(--mt);font-size:13px}
+details{margin-top:8px;color:var(--mt);font-size:13px}
+summary{cursor:pointer}
+footer{padding:14px 22px;border-top:1px solid var(--ln);color:var(--mt);font-size:13px;text-align:center}
+footer a{color:var(--ac)}
+body.m main,body.m header,body.m footer{max-width:412px;margin-left:auto;margin-right:auto}
+body.m header{flex-direction:column;align-items:flex-start}
+body.m .brand h1{font-size:22px}
+body.m main{padding:14px}
+@media(max-width:560px){.brand h1{font-size:22px}main{padding:14px}header{padding:12px 14px}.warn{padding:12px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand"><h1>Egyetem <b>2035</b></h1><span id="sub">Egy nap a Széchenyi István Egyetemen</span></div>
+  <div class="tools">
+    <button class="lang" data-l="hu" aria-pressed="true" title="Magyar"><svg viewBox="0 0 6 4" aria-hidden="true"><rect width="6" height="1.34" fill="#CD2A3E"/><rect y="1.33" width="6" height="1.34" fill="#fff"/><rect y="2.66" width="6" height="1.34" fill="#436F4D"/></svg>Magyar</button>
+    <button class="lang" data-l="en" aria-pressed="false" title="English"><svg viewBox="0 0 60 30" aria-hidden="true"><clipPath id="c"><path d="M0 0v30h60V0z"/></clipPath><clipPath id="d"><path d="M30 15h30v15zv15H0zH0V0zV0h30z"/></clipPath><g clip-path="url(#c)"><path d="M0 0v30h60V0z" fill="#012169"/><path d="M0 0l60 30m0-30L0 30" stroke="#fff" stroke-width="6"/><path d="M0 0l60 30m0-30L0 30" clip-path="url(#d)" stroke="#C8102E" stroke-width="4"/><path d="M30 0v30M0 15h60" stroke="#fff" stroke-width="10"/><path d="M30 0v30M0 15h60" stroke="#C8102E" stroke-width="6"/></g></svg>English</button>
+    <button class="mob" id="mob" aria-pressed="false">Mobilnézet</button>
+  </div>
+</header>
+<main>
+  <div class="player" id="pl">
+    <video id="v" controls playsinline preload="metadata" crossorigin="anonymous"></video>
+  </div>
+  <div class="bar">
+    <span class="t" id="len">4:36 · narrált rövidfilm</span>
+    <button class="fs" id="fs"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg><span id="fst">Teljes képernyő</span></button>
+  </div>
+  <div class="warn" role="note">
+    <div class="ic"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 9h4l5-4v14l-5-4H4z"/><path d="M16 8.5a5 5 0 010 7M18.5 6a8.5 8.5 0 010 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></div>
+    <div><b id="w1">Kapcsold be a hangot!</b><p id="w2">A film narrált: a történetet hangban meséli el. Hanggal együtt nézd vagy hallgasd meg – a felirat csak segítség.</p></div>
+  </div>
+  <p class="note" id="nt">Ez egy elképzelés: a filmet mesterséges intelligencia segítségével készült, nem az egyetem hivatalos terve, a szereplők kitaláltak. A Science Park épületei a TSPC Kft. látványtervei alapján jelennek meg.</p>
+  <details><summary id="ch">Mi változott?</summary><p id="chx">2026. 12. 23. – frissített narráció (öt mondat pontosítva), új önálló lejátszó magyar és angol változattal.</p></details>
+</main>
+<footer><span id="ft">Széchenyi István Egyetem · Győr · 2026</span> · <a href="https://fecoaiall.github.io/ki-irta-ki-vallalja/" target="_blank" rel="noopener">Ki írta? – Ki vállalja?</a></footer>
+<script>
+const B=location.protocol==='file:'?'https://fecoaiall.github.io/SZE-2035/':'';
+const T={hu:{sub:'Egy nap a Széchenyi István Egyetemen',len:'4:36 · narrált rövidfilm',fs:'Teljes képernyő',w1:'Kapcsold be a hangot!',w2:'A film narrált: a történetet hangban meséli el. Hanggal együtt nézd vagy hallgasd meg – a felirat csak segítség.',nt:'Ez egy elképzelés: a film mesterséges intelligencia segítségével készült, nem az egyetem hivatalos terve, a szereplők kitaláltak. A Science Park épületei a TSPC Kft. látványtervei alapján jelennek meg.',ch:'Mi változott?',chx:'2026. 12. 23. – frissített narráció (öt mondat pontosítva), új önálló lejátszó magyar és angol változattal.',mob:'Mobilnézet',sl:'Magyar felirat',ft:'Széchenyi István Egyetem · Győr · 2026'},
+en:{sub:'A day at Széchenyi István University',len:'4:36 · narrated short film',fs:'Full screen',w1:'Please turn on the sound!',w2:'The film is narrated: the story is told by the voice-over. Watch or listen with the sound on – the subtitles are only an aid.',nt:'This is a vision: the film was made with the help of artificial intelligence. It is not an official plan of the university, and the characters are fictional. The Science Park buildings are based on renderings by TSPC Kft.',ch:'What changed?',chx:'23 Dec 2026 – updated narration (five lines refined), new standalone player with Hungarian and English versions.',mob:'Mobilnézet',sl:'English subtitles',ft:'Széchenyi István University · Győr · 2026'}};
+const v=document.getElementById('v'),$=i=>document.getElementById(i);
+let L='hu';
+function set(l,keep){
+  const t=keep?v.currentTime:0,play=keep&&!v.paused;L=l;
+  document.documentElement.lang=l;
+  ['sub','len','w1','w2','nt','ch','chx','ft'].forEach(k=>$(k).textContent=T[l][k]);
+  $('fst').textContent=T[l].fs;
+  document.title=l==='hu'?'Egyetem 2035 · Széchenyi István Egyetem':'University 2035 · Széchenyi István University';
+  document.querySelector('.brand h1').innerHTML=(l==='hu'?'Egyetem':'University')+' <b>2035</b>';
+  document.querySelectorAll('.lang').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===l));
+  v.poster=B+'media/'+l+'.jpg';
+  v.innerHTML='<source src="'+B+'media/'+l+'.mp4" type="video/mp4"><track kind="subtitles" srclang="'+l+'" label="'+T[l].sl+'" src="'+B+'media/'+l+'.vtt">';
+  v.load();
+  if(keep&&t>0){v.addEventListener('loadedmetadata',function f(){v.currentTime=t;if(play)v.play();v.removeEventListener('loadedmetadata',f)})}
+  try{localStorage.setItem('sze2035l',l)}catch(e){}
+  if(history.replaceState)history.replaceState(null,'','#'+l);
+}
+document.querySelectorAll('.lang').forEach(b=>b.onclick=()=>{if(b.dataset.l!==L)set(b.dataset.l,true)});
+$('fs').onclick=()=>{const p=$('pl');
+  if(document.fullscreenElement||document.webkitFullscreenElement){(document.exitFullscreen||document.webkitExitFullscreen).call(document);return}
+  if(p.requestFullscreen)p.requestFullscreen().then(()=>{try{screen.orientation.lock('landscape')}catch(e){}}).catch(()=>{});
+  else if(p.webkitRequestFullscreen)p.webkitRequestFullscreen();
+  else if(v.webkitEnterFullscreen)v.webkitEnterFullscreen();};
+$('mob').onclick=()=>{const on=document.body.classList.toggle('m');$('mob').setAttribute('aria-pressed',on);try{localStorage.setItem('sze2035m',on?1:0)}catch(e){}};
+let s='hu';const h=location.hash.slice(1),q=new URLSearchParams(location.search).get('lang');
+try{s=localStorage.getItem('sze2035l')||s;if(localStorage.getItem('sze2035m')==1){document.body.classList.add('m');$('mob').setAttribute('aria-pressed',true)}}catch(e){}
+if(!h&&!q&&!(function(){try{return localStorage.getItem('sze2035l')}catch(e){}})())s=(navigator.language||'hu').toLowerCase().startsWith('hu')?'hu':'en';
+if(h==='hu'||h==='en')s=h;if(q==='hu'||q==='en')s=q;
+set(s,false);
+</script>
+</body>
+</html>
