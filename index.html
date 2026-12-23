@@ -38,8 +38,6 @@ video{display:block;width:100%;aspect-ratio:16/9;background:#000}
 .warn b{display:block;font-size:17px}
 .warn p{margin:2px 0 0;color:var(--mt);font-size:14px}
 .note{margin-top:18px;color:var(--mt);font-size:13px}
-details{margin-top:8px;color:var(--mt);font-size:13px}
-summary{cursor:pointer}
 footer{padding:14px 22px;border-top:1px solid var(--ln);color:var(--mt);font-size:13px;text-align:center}
 footer a{color:var(--ac)}
 body.m main,body.m header,body.m footer{max-width:412px;margin-left:auto;margin-right:auto}
@@ -71,7 +69,6 @@ body.m main{padding:14px}
     <div><b id="w1">Kapcsold be a hangot!</b><p id="w2">A film narrált: a történetet hangban meséli el. Hanggal együtt nézd vagy hallgasd meg – a felirat csak segítség.</p></div>
   </div>
   <p class="note" id="nt">Ez egy elképzelés: a filmet mesterséges intelligencia segítségével készült, nem az egyetem hivatalos terve, a szereplők kitaláltak. A Science Park épületei a TSPC Kft. látványtervei alapján jelennek meg.</p>
-  <details><summary id="ch">Mi változott?</summary><p id="chx">2026. 12. 23. – frissített narráció (öt mondat pontosítva), új önálló lejátszó magyar és angol változattal.</p></details>
 </main>
 <footer><span id="ft">Széchenyi István Egyetem · Győr · 2026</span> · <a href="https://fecoaiall.github.io/ki-irta-ki-vallalja/" target="_blank" rel="noopener">Ki írta? – Ki vállalja?</a></footer>
 <script>
@@ -83,7 +80,7 @@ let L='hu';
 function set(l,keep){
   const t=keep?v.currentTime:0,play=keep&&!v.paused;L=l;
   document.documentElement.lang=l;
-  ['sub','len','w1','w2','nt','ch','chx','ft'].forEach(k=>$(k).textContent=T[l][k]);
+  ['sub','len','w1','w2','nt','ft'].forEach(k=>$(k).textContent=T[l][k]);
   $('fst').textContent=T[l].fs;
   document.title=l==='hu'?'Egyetem 2035 · Széchenyi István Egyetem':'University 2035 · Széchenyi István University';
   document.querySelector('.brand h1').innerHTML=(l==='hu'?'Egyetem':'University')+' <b>2035</b>';
