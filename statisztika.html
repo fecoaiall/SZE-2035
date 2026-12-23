@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Egyetem 2035 – megtekintések</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23242943'/%3E%3Cpath d='M7 24V15M13 24V9M19 24V12M25 24V6' stroke='%2350ADC9' stroke-width='3.5' stroke-linecap='round'/%3E%3C/svg%3E">
+<style>
+:root{--bg:#161A2C;--sf:#1E2338;--sf2:#252B44;--tx:#EEF2F7;--mt:#AEB6C8;--ln:#323952;--ac:#50ADC9;--am:#F2A230;--hu:#5FBF8A;--en:#6C9BE0}
+:root.light{--bg:#F3F6F9;--sf:#fff;--sf2:#EEF2F7;--tx:#242943;--mt:#5A6178;--ln:#D7DDE8;--ac:#2E86A3;--hu:#2F8F5B;--en:#3D6FBF}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--tx);font:15px/1.5 "Segoe UI",Roboto,Arial,sans-serif}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:14px 22px;border-bottom:1px solid var(--ln)}
+h1{margin:0;font:italic 800 24px/1.1 "Arial Narrow",Arial,sans-serif;text-transform:uppercase;letter-spacing:.02em}
+h1 b{color:var(--ac)}
+.sub{color:var(--mt);font-size:13.5px}
+.tools{display:flex;gap:8px;flex-wrap:wrap}
+.tb{padding:7px 12px;border:1px solid var(--ln);border-radius:999px;background:var(--sf);color:var(--tx);font:600 13px inherit;cursor:pointer;display:inline-flex;align-items:center;gap:6px}
+.tb[aria-pressed=true]{border-color:var(--ac);box-shadow:0 0 0 2px var(--ac) inset}
+.tb svg{width:22px;height:14px;border-radius:2px}
+main{max-width:1180px;margin:0 auto;padding:20px 22px 30px}
+.st{display:flex;align-items:center;gap:10px;flex-wrap:wrap;color:var(--mt);font-size:13px;margin-bottom:14px}
+.dot{width:9px;height:9px;border-radius:50%;background:var(--mt)}
+.dot.ok{background:#3FBF7F;box-shadow:0 0 0 4px #3FBF7F33}.dot.err{background:#E0605A}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.k{background:var(--sf);border:1px solid var(--ln);border-radius:12px;padding:14px 16px}
+.k .l{color:var(--mt);font-size:12.5px;text-transform:uppercase;letter-spacing:.08em;font-weight:700}
+.k .n{font:800 34px/1.15 "Arial Narrow",Arial,sans-serif;margin-top:4px}
+.k .d{font-size:12.5px;color:var(--mt);margin-top:2px}
+.k .d b{color:var(--am)}
+.grid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:12px;margin-top:12px}
+.card{background:var(--sf);border:1px solid var(--ln);border-radius:12px;padding:16px}
+.card h2{margin:0 0 4px;font-size:16px}
+.card .h{color:var(--mt);font-size:12.5px;margin:0 0 12px}
+.leg{display:flex;gap:14px;font-size:12.5px;color:var(--mt);margin-bottom:6px}
+.leg i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px}
+svg.ch{width:100%;height:auto;display:block}
+.rows{display:grid;gap:9px}
+.r{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 10px;font-size:13.5px}
+.bar{grid-column:1/-1;height:8px;border-radius:5px;background:var(--sf2);overflow:hidden}
+.bar span{display:block;height:100%;background:var(--ac);border-radius:5px}
+table{width:100%;border-collapse:collapse;font-size:13.5px}
+td,th{padding:7px 6px;border-bottom:1px solid var(--ln);text-align:right}
+td:first-child,th:first-child{text-align:left}
+th{color:var(--mt);font-weight:600;font-size:12.5px}
+.tw{overflow-x:auto}
+.note{color:var(--mt);font-size:12.5px;margin-top:14px;line-height:1.6}
+.note a,footer a{color:var(--ac)}
+footer{border-top:1px solid var(--ln);padding:12px 22px;color:var(--mt);font-size:12.5px;text-align:center}
+body.m header,body.m main,body.m footer{max-width:412px;margin-left:auto;margin-right:auto}
+body.m .kpis{grid-template-columns:repeat(2,minmax(0,1fr))}
+body.m .grid{grid-template-columns:minmax(0,1fr)}
+@media(max-width:820px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.grid{grid-template-columns:minmax(0,1fr)}main{padding:14px}header{padding:12px 14px}}
+@media print{.tools{display:none}:root{--bg:#fff;--sf:#fff;--tx:#111;--mt:#555;--ln:#ccc}}
+</style>
+</head>
+<body>
+<header>
+  <div><h1 id="t">Egyetem <b>2035</b> · megtekintések</h1><div class="sub" id="sub">A film önálló lejátszójának statisztikája</div></div>
+  <div class="tools">
+    <button class="tb" data-l="hu" aria-pressed="true"><svg viewBox="0 0 6 4"><rect width="6" height="1.34" fill="#CD2A3E"/><rect y="1.33" width="6" height="1.34" fill="#fff"/><rect y="2.66" width="6" height="1.34" fill="#436F4D"/></svg>Magyar</button>
+    <button class="tb" data-l="en" aria-pressed="false"><svg viewBox="0 0 60 30"><clipPath id="c"><path d="M0 0v30h60V0z"/></clipPath><clipPath id="d"><path d="M30 15h30v15zv15H0zH0V0zV0h30z"/></clipPath><g clip-path="url(#c)"><path d="M0 0v30h60V0z" fill="#012169"/><path d="M0 0l60 30m0-30L0 30" stroke="#fff" stroke-width="6"/><path d="M0 0l60 30m0-30L0 30" clip-path="url(#d)" stroke="#C8102E" stroke-width="4"/><path d="M30 0v30M0 15h60" stroke="#fff" stroke-width="10"/><path d="M30 0v30M0 15h60" stroke="#C8102E" stroke-width="6"/></g></svg>English</button>
+    <button class="tb" id="ref">↻ <span id="reft">Frissítés</span></button>
+    <button class="tb" id="th">◐ <span id="tht">Világos</span></button>
+    <button class="tb" id="mob" aria-pressed="false">Mobilnézet</button>
+  </div>
+</header>
+<main>
+  <div class="st"><span class="dot" id="dot"></span><span id="stx">Betöltés…</span></div>
+  <div class="kpis">
+    <div class="k"><div class="l" data-i="k1">Oldalmegnyitás</div><div class="n" id="n_open">–</div><div class="d" id="d_open"></div></div>
+    <div class="k"><div class="l" data-i="k2">Lejátszás indítása</div><div class="n" id="n_play">–</div><div class="d" id="d_play"></div></div>
+    <div class="k"><div class="l" data-i="k3">Végignézés</div><div class="n" id="n_end">–</div><div class="d" id="d_end"></div></div>
+    <div class="k"><div class="l" data-i="k4">Böngészők</div><div class="n" id="n_vis">–</div><div class="d" id="d_vis"></div></div>
+  </div>
+  <div class="grid">
+    <div class="card">
+      <h2 data-i="c1">Meddig nézik? – nyelvenként</h2>
+      <p class="h" data-i="c1h">Hány lejátszás jutott el a film negyedéig, feléig, háromnegyedéig és végéig.</p>
+      <div class="leg"><span><i style="background:var(--hu)"></i><span data-i="hu">Magyar</span></span><span><i style="background:var(--en)"></i><span data-i="en">Angol</span></span></div>
+      <svg class="ch" id="funnel" viewBox="0 0 560 250" role="img" aria-label="Nézési tölcsér"></svg>
+    </div>
+    <div class="card">
+      <h2 data-i="c2">Honnan és hogyan?</h2>
+      <p class="h" data-i="c2h">A megnyitások megoszlása és a használt funkciók.</p>
+      <div class="rows" id="rows"></div>
+    </div>
+  </div>
+  <div class="card" style="margin-top:12px">
+    <h2 data-i="c3">Részletes számok</h2>
+    <div class="tw"><table id="tbl"></table></div>
+  </div>
+  <p class="note" id="nt"></p>
+</main>
+<footer><a href="./" data-i="back">▶ Vissza a filmhez</a> · fecoaiall.github.io/SZE-2035</footer>
+<script>
+const NS='fecoaiall-sze2035',GET='https://abacus.jasoncameron.dev/get/'+NS+'/';
+const KEYS=['megnyitas','megnyitas_hu','megnyitas_en','latogato','inditas','inditas_hu','inditas_en','p25_hu','p50_hu','p75_hu','vegig_hu','p25_en','p50_en','p75_en','vegig_en','vegig','eszkoz_mobil','eszkoz_asztali','forras_portal','letoltott_fajl','teljeskepernyo','nyelvvaltas_hu','nyelvvaltas_en','mobilnezet_gomb','nemitva'];
+const T={hu:{t:'Egyetem <b>2035</b> · megtekintések',sub:'A film önálló lejátszójának statisztikája',k1:'Oldalmegnyitás',k2:'Lejátszás indítása',k3:'Végignézés',k4:'Böngészők',c1:'Meddig nézik? – nyelvenként',c1h:'Hány lejátszás jutott el a film negyedéig, feléig, háromnegyedéig és végéig.',c2:'Honnan és hogyan?',c2h:'A megnyitások megoszlása és a használt funkciók.',c3:'Részletes számok',hu:'Magyar',en:'Angol',back:'▶ Vissza a filmhez',ref:'Frissítés',light:'Világos',dark:'Sötét',load:'Betöltés…',ok:'Élő adat · frissítve: ',err:'A számlálószolgáltatás most nem érhető el. Később próbáld újra.',auto:' · percenként magától frissül',
+ st:['Indítás','25%','50%','75%','Végig'],ofopen:' a megnyitások ',ofplay:' az indítások ',pct:'%-a',since:'az előző megnézésed óta',hu1:'magyar',en1:'angol',
+ r:{mob:'Telefonról / tabletről',desk:'Számítógépről',portal:'A portálról érkezett',file:'Letöltött fájlból',fs:'Teljes képernyő',sw:'Nyelvet váltott',mb:'Mobilnézet gomb',mute:'Lenémította'},
+ th:['Mérőszám','Magyar','Angol','Összesen'],rw:['Oldalmegnyitás','Lejátszás indítása','Eljutott a 25%-ig','Eljutott az 50%-ig','Eljutott a 75%-ig','Végignézte','Végignézési arány'],
+ nt:'Mit számol? Egy megnyitás = egy böngészőlap-munkamenet, a frissítés nem számít újnak. A „Böngészők” egy böngészőt csak egyszer számol, ez közelíti a különböző nézők számát (aki másik gépről vagy inkognitóban jön, újnak számít). A 25, 50, 75 százalék és a végignézés a ténylegesen lejátszott időből számít (végignézés: a film legalább 90 százaléka), így az előre tekerés nem számít nézésnek, és minden szakasz munkamenetenként egyszer számít. A saját megnyitásaid is beleszámítanak. A számlálás 2026. december 23-án indult, nullától. A számokat a külső, ingyenes Abacus szolgáltatás tárolja; csak darabszám megy ki, személyes adat, IP-cím vagy süti nem. Az oldal nincs belinkelve és a keresők elől rejtett, de akinek megvan a címe, megnézheti.'},
+en:{t:'University <b>2035</b> · views',sub:'Statistics of the film’s standalone player',k1:'Page opens',k2:'Plays started',k3:'Watched to the end',k4:'Browsers',c1:'How far do they watch? – by language',c1h:'How many plays reached a quarter, half, three quarters and the end of the film.',c2:'Where from and how?',c2h:'Breakdown of page opens and the features used.',c3:'Detailed numbers',hu:'Hungarian',en:'English',back:'▶ Back to the film',ref:'Refresh',light:'Light',dark:'Dark',load:'Loading…',ok:'Live data · updated: ',err:'The counter service is not reachable right now. Please try again later.',auto:' · refreshes every minute',
+ st:['Start','25%','50%','75%','End'],ofopen:' of page opens',ofplay:' of plays',pct:'%',since:'since your last visit',hu1:'Hungarian',en1:'English',
+ r:{mob:'From phone / tablet',desk:'From computer',portal:'Came from the portal',file:'From the downloaded file',fs:'Full screen',sw:'Switched language',mb:'Mobile view button',mute:'Muted the sound'},
+ th:['Metric','Hungarian','English','Total'],rw:['Page opens','Plays started','Reached 25%','Reached 50%','Reached 75%','Watched to the end','Completion rate'],
+ nt:'What is counted? One page open = one browser-tab session; reloading does not count again. “Browsers” counts each browser once, which approximates the number of different viewers (another device or incognito counts as new). The 25, 50, 75 per cent and completion stages are based on the time actually played (completion: at least 90 per cent of the film), so skipping ahead does not count as watching, and each stage counts once per session. Your own visits are included. Counting started on 23 December 2026, from zero. The numbers are stored by the free external Abacus service; only counts are sent, no personal data, IP address or cookies. The page is not linked anywhere and hidden from search engines, but anyone with its address can view it.'}};
+let L='hu',D={},P={};const $=i=>document.getElementById(i);
+try{L=localStorage.getItem('sze2035l')||'hu';P=JSON.parse(localStorage.getItem('sze2035stat_prev')||'{}')}catch(e){}
+if(location.hash==='#en'||location.hash==='#hu')L=location.hash.slice(1);
+const f=n=>n==null?'–':n.toLocaleString(L==='hu'?'hu-HU':'en-GB');
+const pc=(a,b)=>b?Math.round(a/b*100):0;
+async function get(k){try{const r=await fetch(GET+k+'?t='+Date.now(),{cache:'no-store'});if(r.status===404)return 0;if(!r.ok)throw 0;const j=await r.json();return j.value||0}catch(e){return null}}
+async function load(){$('stx').textContent=T[L].load;const v=await Promise.all(KEYS.map(get));let bad=v.every(x=>x===null);KEYS.forEach((k,i)=>D[k]=v[i]??0);
+ $('dot').className='dot '+(bad?'err':'ok');
+ $('stx').textContent=bad?T[L].err:T[L].ok+new Date().toLocaleTimeString(L==='hu'?'hu-HU':'en-GB',{hour:'2-digit',minute:'2-digit',second:'2-digit'})+T[L].auto;
+ if(!bad){render();try{const now=Date.now();if(!P.t||now-P.t>30*60*1000){localStorage.setItem('sze2035stat_prev',JSON.stringify({t:now,d:D}))}}catch(e){}}}
+function delta(k){const base=P.d;if(!base||base[k]==null)return '';const x=D[k]-base[k];return x>0?' · <b>+'+f(x)+'</b> '+T[L].since:''}
+function render(){const t=T[L];
+ $('n_open').textContent=f(D.megnyitas);$('d_open').innerHTML=t.hu1+' '+f(D.megnyitas_hu)+' · '+t.en1+' '+f(D.megnyitas_en)+delta('megnyitas');
+ $('n_play').textContent=f(D.inditas);$('d_play').innerHTML=(L==='hu'?'a megnyitások '+pc(D.inditas,D.megnyitas)+'%-a':pc(D.inditas,D.megnyitas)+'% of page opens')+delta('inditas');
+ $('n_end').textContent=f(D.vegig);$('d_end').innerHTML=(L==='hu'?'az indítások '+pc(D.vegig,D.inditas)+'%-a':pc(D.vegig,D.inditas)+'% of plays')+delta('vegig');
+ $('n_vis').textContent=f(D.latogato);$('d_vis').innerHTML=(L==='hu'?'különböző böngészőből':'different browsers')+delta('latogato');
+ funnel();rows();table()}
+function funnel(){const t=T[L],H=['inditas_hu','p25_hu','p50_hu','p75_hu','vegig_hu'],E=['inditas_en','p25_en','p50_en','p75_en','vegig_en'];
+ const mx=Math.max(1,...H.map(k=>D[k]),...E.map(k=>D[k]));const W=560,X0=10,bw=104,gh=180,top=30;let s='';
+ for(let i=0;i<5;i++){const x=X0+i*110;[[H[i],'var(--hu)',0],[E[i],'var(--en)',1]].forEach(([k,c,j])=>{const h=Math.round(D[k]/mx*gh);const bx=x+6+j*48;s+=`<rect x="${bx}" y="${top+gh-h}" width="42" height="${Math.max(h,1)}" rx="4" fill="${c}"/><text x="${bx+21}" y="${top+gh-h-7}" text-anchor="middle" font-size="13" font-weight="700" fill="currentColor">${f(D[k])}</text>`});
+  s+=`<text x="${x+54}" y="${top+gh+22}" text-anchor="middle" font-size="12.5" fill="var(--mt)">${t.st[i]}</text>`}
+ s+=`<line x1="${X0}" y1="${top+gh+.5}" x2="${W-10}" y2="${top+gh+.5}" stroke="var(--ln)"/>`;$('funnel').innerHTML=s;$('funnel').style.color='var(--tx)'}
+function rows(){const r=T[L].r,o=Math.max(1,D.megnyitas);const it=[['mob',D.eszkoz_mobil],['desk',D.eszkoz_asztali],['portal',D.forras_portal],['file',D.letoltott_fajl],['fs',D.teljeskepernyo],['sw',D.nyelvvaltas_hu+D.nyelvvaltas_en],['mb',D.mobilnezet_gomb],['mute',D.nemitva]];
+ $('rows').innerHTML=it.map(([k,n])=>`<div class="r"><span>${r[k]}</span><b>${f(n)} <span style="color:var(--mt);font-weight:400">· ${pc(n,o)}%</span></b><div class="bar"><span style="width:${Math.min(100,pc(n,o))}%"></span></div></div>`).join('')}
+function table(){const t=T[L];const ks=[['megnyitas_hu','megnyitas_en','megnyitas'],['inditas_hu','inditas_en','inditas'],['p25_hu','p25_en'],['p50_hu','p50_en'],['p75_hu','p75_en'],['vegig_hu','vegig_en','vegig']];
+ let h='<tr>'+t.th.map(x=>'<th>'+x+'</th>').join('')+'</tr>';
+ ks.forEach((k,i)=>{const tot=k[2]?D[k[2]]:D[k[0]]+D[k[1]];h+=`<tr><td>${t.rw[i]}</td><td>${f(D[k[0]])}</td><td>${f(D[k[1]])}</td><td><b>${f(tot)}</b></td></tr>`});
+ h+=`<tr><td>${t.rw[6]}</td><td>${pc(D.vegig_hu,D.inditas_hu)}%</td><td>${pc(D.vegig_en,D.inditas_en)}%</td><td><b>${pc(D.vegig,D.inditas)}%</b></td></tr>`;$('tbl').innerHTML=h}
+function lang(l){L=l;document.documentElement.lang=l;const t=T[l];$('t').innerHTML=t.t;$('sub').textContent=t.sub;document.querySelectorAll('[data-i]').forEach(e=>e.textContent=t[e.dataset.i]);$('nt').textContent=t.nt;$('reft').textContent=t.ref;$('tht').textContent=document.documentElement.classList.contains('light')?t.dark:t.light;
+ document.querySelectorAll('.tb[data-l]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===l));document.title=l==='hu'?'Egyetem 2035 – megtekintések':'University 2035 – views';if(D.megnyitas!=null)render();try{localStorage.setItem('sze2035l',l)}catch(e){}}
+document.querySelectorAll('.tb[data-l]').forEach(b=>b.onclick=()=>lang(b.dataset.l));
+$('ref').onclick=load;
+$('th').onclick=()=>{const on=document.documentElement.classList.toggle('light');$('tht').textContent=on?T[L].dark:T[L].light;try{localStorage.setItem('sze2035th',on?1:0)}catch(e){}};
+$('mob').onclick=()=>{const on=document.body.classList.toggle('m');$('mob').setAttribute('aria-pressed',on);try{localStorage.setItem('sze2035m',on?1:0)}catch(e){}};
+try{if(localStorage.getItem('sze2035th')==1)document.documentElement.classList.add('light');if(localStorage.getItem('sze2035m')==1){document.body.classList.add('m');$('mob').setAttribute('aria-pressed',true)}}catch(e){}
+lang(L);load();setInterval(load,60000);
+</script>
+</body>
+</html>

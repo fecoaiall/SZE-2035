@@ -92,18 +92,36 @@ function set(l,keep){
   try{localStorage.setItem('sze2035l',l)}catch(e){}
   if(history.replaceState)history.replaceState(null,'','#'+l);
 }
-document.querySelectorAll('.lang').forEach(b=>b.onclick=()=>{if(b.dataset.l!==L)set(b.dataset.l,true)});
+document.querySelectorAll('.lang').forEach(b=>b.onclick=()=>{if(b.dataset.l!==L){set(b.dataset.l,true);once('nyelvvaltas_'+b.dataset.l)}});
 $('fs').onclick=()=>{const p=$('pl');
   if(document.fullscreenElement||document.webkitFullscreenElement){(document.exitFullscreen||document.webkitExitFullscreen).call(document);return}
   if(p.requestFullscreen)p.requestFullscreen().then(()=>{try{screen.orientation.lock('landscape')}catch(e){}}).catch(()=>{});
   else if(p.webkitRequestFullscreen)p.webkitRequestFullscreen();
   else if(v.webkitEnterFullscreen)v.webkitEnterFullscreen();};
-$('mob').onclick=()=>{const on=document.body.classList.toggle('m');$('mob').setAttribute('aria-pressed',on);try{localStorage.setItem('sze2035m',on?1:0)}catch(e){}};
+$('mob').onclick=()=>{once('mobilnezet_gomb');const on=document.body.classList.toggle('m');$('mob').setAttribute('aria-pressed',on);try{localStorage.setItem('sze2035m',on?1:0)}catch(e){}};
 let s='hu';const h=location.hash.slice(1),q=new URLSearchParams(location.search).get('lang');
 try{s=localStorage.getItem('sze2035l')||s;if(localStorage.getItem('sze2035m')==1){document.body.classList.add('m');$('mob').setAttribute('aria-pressed',true)}}catch(e){}
 if(!h&&!q&&!(function(){try{return localStorage.getItem('sze2035l')}catch(e){}})())s=(navigator.language||'hu').toLowerCase().startsWith('hu')?'hu':'en';
 if(h==='hu'||h==='en')s=h;if(q==='hu'||q==='en')s=q;
 set(s,false);
+
+/* Megtekintésszámláló (Abacus) – csak darabszámot küld, személyes adatot nem */
+const NS='fecoaiall-sze2035',AB='https://abacus.jasoncameron.dev/hit/'+NS+'/';
+const LOCAL=/^(localhost|127\.)/.test(location.hostname);
+function hit(k){if(LOCAL)return;try{fetch(AB+k,{mode:'cors',keepalive:true}).catch(()=>{})}catch(e){}}
+function once(k,store){let st;try{st=store==='l'?localStorage:sessionStorage}catch(e){st=null}const key='sze2035c_'+k;try{if(st&&st.getItem(key))return}catch(e){}hit(k);try{st&&st.setItem(key,1)}catch(e){}}
+once('megnyitas');once('latogato','l');
+once(innerWidth<700||/Android|iPhone|iPad|Mobile/i.test(navigator.userAgent)?'eszkoz_mobil':'eszkoz_asztali');
+if(location.protocol==='file:')once('letoltott_fajl');
+if(document.referrer&&/ki-irta-ki-vallalja/.test(document.referrer))once('forras_portal');
+once('megnyitas_'+L);
+v.addEventListener('play',()=>{once('inditas');once('inditas_'+L)});
+const WT={hu:0,en:0};let lastT=null;
+v.addEventListener('seeking',()=>{lastT=null});v.addEventListener('emptied',()=>{lastT=null});
+v.addEventListener('timeupdate',()=>{if(!v.duration)return;const t=v.currentTime;if(lastT!==null&&!v.paused){const d=t-lastT;if(d>0&&d<2)WT[L]+=d}lastT=t;const p=WT[L]/v.duration;[[.25,'p25'],[.5,'p50'],[.75,'p75'],[.9,'vegig']].forEach(([x,k])=>{if(p>=x){once(k+'_'+L);if(k==='vegig')once('vegig')}})});
+v.addEventListener('volumechange',()=>{if(!v.muted&&v.volume>0)return;once('nemitva')});
+document.addEventListener('fullscreenchange',()=>{if(document.fullscreenElement)once('teljeskepernyo')});
+v.addEventListener('webkitbeginfullscreen',()=>once('teljeskepernyo'));
 </script>
 </body>
 </html>
